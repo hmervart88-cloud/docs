@@ -14,6 +14,7 @@
 * [Core concepts](core-concepts/core-concepts.md)
 * [Workspaces and projects](core-concepts/workspaces-and-projects.md)
 * [Permissions](core-concepts/permissions.md)
+* [Modular human and AI workspace](core-concepts/modular-workspace.md)
 
 ## Guides
 
