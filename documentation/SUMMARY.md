@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Welcome](README.md)
+* [AXIOM CORE / NX – Infrastructure Identity & Rights](axiom-core-nx-infrastructure-identity-and-rights.md)
 
 ## Getting Started
 
