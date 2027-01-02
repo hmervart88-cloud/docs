@@ -1,4 +1,4 @@
-# SALE ADDENDUM: xStocks AND TOKENIZED SECURITIES
+# SALE ADDENDUM: xStocks, CODEX AND TOKENIZED SECURITIES
 ## AXIOM Digital and Financial Asset Portfolio
 **Date:** 2 January 2027  
 **Status:** Seller-declared asset portfolio; supporting documentation is stated by the seller to be available for controlled due diligence.
@@ -24,7 +24,13 @@ The document identifies **Backed Assets (JE) Limited** as issuer of tokenized se
 
 The same prospectus describes a Tokenization Services Agreement with Payward, Inc. effective 5 January 2026 in connection with xStocks services. This issuer/platform relationship does not, by itself, determine ownership of the seller's individual positions.
 
-## 3. Transaction treatment
+## 3. CODEX AND SELLER-CREATED DEVELOPMENT ASSETS
+
+The sale scope expressly includes seller-declared Codex-related work product and development assets, to the extent owned by the seller and transferable. This may include seller-authored source code, repositories, patches, scripts, prompts, agent instructions, workflow definitions, test suites, technical documentation, integration code, configuration files and project-specific automation created by or assigned to the seller.
+
+The sale does not purport to transfer OpenAI's Codex product, models, trademarks, infrastructure, service rights or intellectual property. Any third-party service subscription or account is included only where its terms permit assignment or transfer. The buyer may acquire the seller-owned work product and associated transferable rights, not the underlying third-party platform itself.
+
+## 4. Transaction treatment
 
 The xStocks portfolio is offered as a distinct digital-securities asset lot and may be:
 1. transferred in kind, where the applicable instrument, custody arrangement, platform rules and law permit; or
@@ -32,26 +38,27 @@ The xStocks portfolio is offered as a distinct digital-securities asset lot and 
 
 No guaranteed execution price, liquidity, redemption timing or same-day settlement is represented by this sale notice. Any transaction is subject to instrument-specific transfer restrictions, investor eligibility, KYC/AML requirements, applicable selling restrictions, custody procedures and confirmation of the seller's available positions.
 
-## 4. Other tokenized securities and financial instruments
+## 5. Other tokenized securities and financial instruments
 
 The wider sale scope also includes other seller-declared tokenized securities, digital financial instruments and associated rights identified in the AXIOM portfolio records, including instruments for which the seller holds supporting issue documentation, subject to item-by-item verification and transferability review.
 
-## 5. Due-diligence schedule
+## 6. Due-diligence schedule
 
-The controlled data room is to contain, for each position where available:
-- product name, ticker and ISIN;
+The controlled data room is to contain, for each position or work-product asset where available:
+- product name, ticker and ISIN for securities;
 - issuer and applicable Base Prospectus, supplement and Final Terms;
 - quantity and denomination;
 - custody account or wallet and relevant network;
 - acquisition/holding evidence and transaction history;
 - valuation timestamp, reference price and currency;
 - transfer, redemption and settlement route;
+- repository, commit history, authorship/contributor records and IP assignments for software assets;
 - restrictions, fees and required investor eligibility.
 
 Private keys, passwords, API credentials, personal identity documents and unrestricted account access are excluded from public disclosure and must not be placed in this public repository.
 
-## 6. Important distinction
+## 7. Important distinction
 
-This notice records the seller's express instruction to include the seller's xStocks holdings and related rights in the sale portfolio. The public prospectus is issue documentation; it is not, on its own, a position statement for a particular investor. The seller's individual position evidence and any account-specific confirmations are to be reviewed confidentially by the buyer and relevant regulated intermediaries.
+This notice records the seller's express instruction to include the seller's xStocks holdings and related rights, as well as seller-owned Codex-related work product, in the sale portfolio. The public prospectus is issue documentation; it is not, on its own, a position statement for a particular investor. The seller's individual position evidence and any account-specific confirmations are to be reviewed confidentially by the buyer and relevant regulated intermediaries.
 
 This document is an indication of sale scope, not an offer to the public of securities, an investment recommendation, a redemption instruction, a payment demand or a representation that a transaction or settlement has already occurred. Any sale must be structured and completed in compliance with applicable law and the relevant product terms.
